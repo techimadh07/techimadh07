@@ -1,5 +1,5 @@
-# 💫 About Me:
-🔭 I’m currently working on improving my programming and problem-solving skills.<br><br>🤝 I’m looking to collaborate on beginner-friendly open-source projects.<br><br>🌱 I’m currently learning Python, C++, and Data Structures & Algorithms.<br><br>💬 Ask me about Python, C++, programming fundamentals, and problem-solving.<br><br>⚡ Fun fact: I enjoy turning complex problems into simple solutions.
+Profile Overview:
+I’m currently working on improving my programming and problem-solving skills.<br><br>  I’m looking to collaborate on beginner-friendly open-source projects.<br><br>  I’m currently learning Python, C++, and Data Structures & Algorithms.<br><br> Mini Professional in Python, C++, programming fundamentals, and problem-solving.<br><br>  The reason why I choose to love coding is I enjoy turning complex problems into simple solutions.
 
 
 ## 🌐 Socials:
